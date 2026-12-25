@@ -1,0 +1,52 @@
+[size=6][b]MT2 Better Quests[/b][/size]
+You built a whole world, and your new quest giver sends visitors to an inn to "Locate a moldy plum". This mod gives random quests a target that suits the quest giver and a title that fits.
+
+🛟 [b]Need help or found a bug?[/b] Get support at [url=https://support.doodesch.de/betterquests]support.doodesch.de/betterquests[/url].
+
+[url=https://mods.doodesch.de][img]https://mods.doodesch.de/img/badge.png[/img][/url]
+
+[size=5][b]What it does[/b][/size]
+[list]
+[*][b]Better targets:[/b] monsters nearby, elite monsters as a finale, inns, shops, sights and other characters in the region. A giver does not use a target twice.
+[*][b]Better titles:[/b] "Crocodiles ate my lunch", "Rumours at the tavern", "A letter for Queen Ricker". Names from your world appear in them.
+[*][b]Your titles stay:[/b] change the target of a quest, and the title you wrote is still there.
+[*][b]Old quests, too:[/b] replace the random quests of one giver or of the whole world, and put them back if you liked them better.
+[/list]
+Quests with a title of your own stay as they are.
+
+[size=5][b]Requirements[/b][/size]
+[list]
+[*]MMORPG Tycoon 2 game build 26719430 on Steam (Windows x64)
+[*][url=https://www.nexusmods.com/mmorpgtycoon2/mods/25]MT2 Mod Framework[/url] 0.9.4 or newer
+[/list]
+
+[size=5][b]Installation[/b][/size]
+[list=1]
+[*]Close the game. Install the [url=https://www.nexusmods.com/site/mods/2465]MMORPG Tycoon 2 Vortex Extension[/url] and the Framework Runtime.
+[*]Install Better Quests through Vortex, enable it and deploy.
+[*]Start the game through Steam and load a world.
+[/list]
+By hand: extract the folder [font=Courier New]doodesch.better-quests[/font] into [font=Courier New]mods[/font] in your Framework profile.
+
+[size=5][b]How to use[/b][/size]
+New random quests are better right away.
+[list]
+[*][b]One quest giver:[/b] open its [b]Quests[/b] tab and choose [b]Replace random quests[/b]. Choose it again until you like the result.
+[*][b]The whole world:[/b] open [b]Mods...[/b], select [b]Better Quests[/b] and choose [b]Open Better Quests[/b]. [b]New titles[/b] keeps the targets, [b]New targets and titles[/b] changes both. [b]Put back[/b] works until you leave the world.
+[/list]
+The mod settings have one value: the share of hunts among new random quests.
+
+[size=5][b]Good to know[/b][/size]
+[list]
+[*]Titles are in English, like the random titles of the game.
+[*]Works together with [url=https://www.nexusmods.com/mmorpgtycoon2/mods/34]Quest Chains[/url].
+[*]For singleplayer worlds. The mod switches itself off in a co-op session.
+[/list]
+
+[size=5][b]Uninstall[/b][/size]
+Close the game, remove the mod in Vortex and deploy. Your world still loads and keeps the quests.
+
+[size=5][b]Credits[/b][/size]
+By DooDesch, [url=https://github.com/DooDesch-Mods/MMORPGTycoon2-BetterQuests/blob/main/LICENSE.md]Better Quests License[/url]. Uses nlohmann/json (MIT License). MMORPG Tycoon 2 is by VectorStorm. This is an independent community project. [url=https://github.com/DooDesch-Mods/MMORPGTycoon2-BetterQuests]Source and changelog[/url]
+
+[size=2][color=#888888]Thanks to everyone who endorses, reports bugs or shares ideas. Tips toward server costs: [url=https://ko-fi.com/doodesch]ko-fi.com/doodesch[/url][/color][/size]

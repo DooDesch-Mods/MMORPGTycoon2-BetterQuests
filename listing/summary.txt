@@ -1,0 +1,1 @@
+Random quests pick targets that suit the quest giver and get titles that fit. No more "Locate a moldy plum" at the inn. Needs MT2 Mod Framework 0.9.4.

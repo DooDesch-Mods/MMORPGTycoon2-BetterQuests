@@ -1,6 +1,6 @@
 # Better Quests
 
-> 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/betterquests](https://support.doodesch.de/betterquests).
+> 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/mmorpgtycoon2-betterquests](https://support.doodesch.de/mmorpgtycoon2-betterquests).
 
 You built a whole world, and your new quest giver sends visitors to an inn to "Locate a moldy plum". The game rolls the target and the title of a random quest separately, and it looks at neither your world nor the quests that are already there. Better Quests picks both from your world.
 

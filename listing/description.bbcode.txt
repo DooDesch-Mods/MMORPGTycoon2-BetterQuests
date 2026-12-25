@@ -1,7 +1,7 @@
 [size=6][b]MT2 Better Quests[/b][/size]
 You built a whole world, and your new quest giver sends visitors to an inn to "Locate a moldy plum". This mod gives random quests a target that suits the quest giver and a title that fits.
 
-🛟 [b]Need help or found a bug?[/b] Get support at [url=https://support.doodesch.de/betterquests]support.doodesch.de/betterquests[/url].
+🛟 [b]Need help or found a bug?[/b] Get support at [url=https://support.doodesch.de/mmorpgtycoon2-betterquests]support.doodesch.de/mmorpgtycoon2-betterquests[/url].
 
 [url=https://mods.doodesch.de][img]https://mods.doodesch.de/img/badge.png[/img][/url]
 

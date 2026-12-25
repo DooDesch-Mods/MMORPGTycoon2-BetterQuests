@@ -171,7 +171,7 @@ constexpr bool is_building(Kind kind) { return !is_fight(kind) && kind != Kind::
 inline bool usable(std::string_view name) { return !name.empty() && name.find_first_of("{}#@*") == std::string_view::npos; }
 
 // The finished title, or nothing when a name is missing or the title would be too long.
-inline std::string fill(std::string_view pattern, std::string_view name, std::string_view region) {
+inline std::string compose(std::string_view pattern, std::string_view name, std::string_view region) {
     std::string result;
     for (const char letter : pattern) {
         const auto part = letter == '*' ? monster_placeholder : letter == '@' ? name : letter == '#' ? region : std::string_view(&letter, 1);
@@ -184,7 +184,7 @@ inline std::vector<std::string> titles(Kind kind, std::string_view name, std::st
     std::vector<std::string> result;
     const auto add = [&](const std::vector<std::string_view>& patterns) {
         for (const auto pattern : patterns)
-            if (auto title = fill(pattern, name, region); !title.empty()) result.push_back(std::move(title));
+            if (auto title = compose(pattern, name, region); !title.empty()) result.push_back(std::move(title));
     };
     if (is_building(kind) && usable(name)) add(templates(Kind::other));
     if (result.empty()) add(templates(kind == Kind::other ? Kind::scenery : kind));
@@ -236,7 +236,7 @@ inline bool from_mod(std::string_view title, const Names& names) {
         for (const auto pattern : templates(Kind(kind))) {
             const auto slot = pattern.find('@');
             if (slot == std::string_view::npos) {
-                if (fill(pattern, {}, names.region) == title) return true;
+                if (compose(pattern, {}, names.region) == title) return true;
                 continue;
             }
             const auto head = pattern.substr(0, slot), tail = pattern.substr(slot + 1);

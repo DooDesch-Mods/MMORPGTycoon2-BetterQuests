@@ -28,11 +28,11 @@ int main() {
         }
         check(titles(kind, {}, {}).size() >= 1, kind_name + " has a title without names");
         for (const auto pattern : templates(kind))
-            check(!fill(pattern, "Ande", "Westmoon").empty(), "a title that is always too long: " + std::string(pattern));
+            check(!compose(pattern, "Ande", "Westmoon").empty(), "a title that is always too long: " + std::string(pattern));
     }
     check(titles(Kind::inn, "The Prancing Pony", "Westmoon").front() == "Visit The Prancing Pony", "a named building appears in the title");
     check(!usable("{building_variant_inn_boat_displayname} #1"), "a key of the language files is no name");
-    check(fill("Talk to @", "{npc}", "").empty(), "a title never holds a key");
+    check(compose("Talk to @", "{npc}", "").empty(), "a title never holds a key");
 
     check(from_game("Locate a moldy plum", names), "a fetch title of the game");
     check(from_game("Bash the {monstertypename}s", names), "a hunt title of the game");

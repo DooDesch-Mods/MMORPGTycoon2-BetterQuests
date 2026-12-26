@@ -2,6 +2,8 @@
 
 > 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/mmorpgtycoon2-betterquests](https://support.doodesch.de/mmorpgtycoon2-betterquests).
 
+![MT2 Better Quests - Quests that fit your world](assets/brand/banner.jpg)
+
 You built a whole world, and your new quest giver sends visitors to an inn to "Locate a moldy plum". The game rolls the target and the title of a random quest separately, and it looks at neither your world nor the quests that are already there. Better Quests picks both from your world.
 
 ## What it does

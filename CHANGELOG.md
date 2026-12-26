@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2
+
+Requires MT2 Mod Framework 0.9.4 and game build 26719430.
+
+### Changed
+
+- The Mods window of MT2 Mod Framework 0.10.0 and newer shows a game icon for Better Quests.
+
 ## 0.1.1
 
 Requires MT2 Mod Framework 0.9.4 and game build 26719430.

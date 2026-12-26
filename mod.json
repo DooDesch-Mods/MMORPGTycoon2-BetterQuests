@@ -3,7 +3,7 @@
   "name": "Better Quests",
   "description": "Random quests lead to places, monsters and characters that suit the quest giver, and their titles say what they are about.",
   "icon": "icon-rolling_dice",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "api_version": "1.5.0",
   "type": "native",
   "entry": "MT2BetterQuests.dll",

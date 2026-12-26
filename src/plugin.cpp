@@ -630,7 +630,7 @@ void MT2FW_CALL on_render(void*, const char*, size_t) {
             next_count = 0;
         }
         if (!window_open) return;
-        const auto result = request("ui.document", {{"document", {{"id", "main"}, {"title", "Better Quests"}, {"width", 560}, {"height", 420},
+        const auto result = request("ui.document", {{"document", {{"id", "main"}, {"title", "Better Quests"}, {"width", 560}, {"height", 470},
                                                                   {"content", {{"type", "panel"}, {"id", "root"}, {"children", page()}}}}}});
         window_open = result.at("open").get<bool>();
         for (const auto& id : result.value("clicked", Json::array())) click(id.get<std::string>());

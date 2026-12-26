@@ -101,7 +101,7 @@ inline const std::vector<std::string_view>& templates(Kind kind) {
         "*s on the loose", "Save us from *s", "These *s must go", "*s scare me", "I can hear *s", "*s ate my lunch", "*s stole my hat",
         "No *s in town", "Keep the *s away", "Who let *s in?", "One * too many", "Fewer *s, please", "* trouble", "Not another *!"};
     static const List elite{
-        "Defeat @", "Bring down @", "@ must fall", "Wanted: @", "The legend of @", "@ is back", "Face @", "Hunt down @", "Beware of @",
+        "Slay @", "Bring down @", "@ must fall", "Wanted: @", "The legend of @", "@ is back", "Face @", "Hunt down @", "Beware of @",
         "The bounty on @", "Nobody beats @", "Who is afraid of @?", "A worthy opponent", "Not your average monster"};
     static const List inn{
         "Rest at the inn", "A warm bed for the night", "Find a place to sleep", "Get some sleep", "Dinner at the inn",

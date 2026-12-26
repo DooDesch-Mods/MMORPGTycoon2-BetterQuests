@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.1
+
+Requires MT2 Mod Framework 0.9.4 and game build 26719430.
+
+### Fixed
+
+- The window no longer counts quests with the title "Defeat ..." from Better Quests as random quests of the game. New quests against elite monsters say "Slay ..." instead.
+- All buttons fit into the window without scrolling.
+
 ## 0.1.0
 
 First release. Requires MT2 Mod Framework 0.9.4 and game build 26719430.

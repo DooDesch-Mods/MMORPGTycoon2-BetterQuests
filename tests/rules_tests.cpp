@@ -24,6 +24,7 @@ int main() {
             for (const auto& title : options) {
                 check(title.size() <= longest_title, "length of " + title);
                 check(from_mod(title, names), "own title " + title);
+                check(!from_game(title, names), "the game writes the same title: " + title);
             }
         }
         check(titles(kind, {}, {}).size() >= 1, kind_name + " has a title without names");
